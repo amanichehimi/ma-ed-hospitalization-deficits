@@ -1,4 +1,4 @@
-# Estimating Missed Emergency Department Hospitalizations in Massachusetts During COVID-19
+## Estimating Missed Emergency Department Hospitalizations in Massachusetts During COVID-19
 
 M.S. Biostatistics thesis, UMass Amherst (2025), in partnership with the Massachusetts Department of Public Health.
 
